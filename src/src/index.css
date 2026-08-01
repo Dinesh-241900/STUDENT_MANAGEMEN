@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+/* Theme: Aquatic (Fresh Ocean Light Theme) */
+html[data-theme="aquatic"], .theme-aquatic {
+  color-scheme: light;
+  --bg-gradient: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 50%, #e0f7fa 100%);
+  --card-bg: #ffffff;
+  --card-border: #0284c7;
+  --text-main: #0f172a;
+}
+
+html[data-theme="aquatic"] body,
+html[data-theme="aquatic"] #root {
+  background: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 50%, #e0f7fa 100%) !important;
+  color: #0f172a !important;
+}
+
+html[data-theme="aquatic"] [class*="bg-slate-950"] {
+  background-color: #ffffff !important;
+  border-color: #0284c7 !important;
+  color: #0f172a !important;
+}
+
+html[data-theme="aquatic"] [class*="bg-slate-900"] {
+  background-color: #f0f9ff !important;
+  border-color: #38bdf8 !important;
+  color: #0f172a !important;
+}
+
+html[data-theme="aquatic"] [class*="bg-slate-800"] {
+  background-color: #e0f2fe !important;
+  border-color: #0284c7 !important;
+  color: #0f172a !important;
+}
+
+html[data-theme="aquatic"] [class*="bg-slate-700"] {
+  background-color: #bae6fd !important;
+  border-color: #0284c7 !important;
+  color: #0f172a !important;
+}
+
+html[data-theme="aquatic"] [class*="text-amber-300"],
+html[data-theme="aquatic"] [class*="text-amber-200"],
+html[data-theme="aquatic"] [class*="text-amber-400"],
+html[data-theme="aquatic"] [class*="text-teal-300"] {
+  color: #0369a1 !important;
+}
+
+html[data-theme="aquatic"] [class*="text-slate-100"],
+html[data-theme="aquatic"] [class*="text-slate-200"],
+html[data-theme="aquatic"] [class*="text-slate-300"],
+html[data-theme="aquatic"] [class*="text-slate-400"] {
+  color: #1e293b !important;
+}
+
+/* Theme: Desert (Warm Cream Light Theme) */
+html[data-theme="desert"], .theme-desert {
+  color-scheme: light;
+  --bg-gradient: linear-gradient(135deg, #fef3c7 0%, #fffbeb 50%, #fef9c3 100%);
+  --card-bg: #ffffff;
+  --card-border: #d97706;
+  --text-main: #451a03;
+}
+
+html[data-theme="desert"] body,
+html[data-theme="desert"] #root {
+  background: linear-gradient(135deg, #fef3c7 0%, #fffbeb 50%, #fef9c3 100%) !important;
+  color: #451a03 !important;
+}
+
+html[data-theme="desert"] [class*="bg-slate-950"] {
+  background-color: #ffffff !important;
+  border-color: #d97706 !important;
+  color: #451a03 !important;
+}
+
+html[data-theme="desert"] [class*="bg-slate-900"] {
+  background-color: #fff7ed !important;
+  border-color: #f59e0b !important;
+  color: #451a03 !important;
+}
+
+html[data-theme="desert"] [class*="bg-slate-800"] {
+  background-color: #fef3c7 !important;
+  border-color: #d97706 !important;
+  color: #451a03 !important;
+}
+
+html[data-theme="desert"] [class*="bg-slate-700"] {
+  background-color: #fde68a !important;
+  border-color: #d97706 !important;
+  color: #451a03 !important;
+}
+
+html[data-theme="desert"] [class*="text-amber-300"],
+html[data-theme="desert"] [class*="text-amber-200"],
+html[data-theme="desert"] [class*="text-amber-400"],
+html[data-theme="desert"] [class*="text-teal-300"] {
+  color: #78350f !important;
+}
+
+html[data-theme="desert"] [class*="text-slate-100"],
+html[data-theme="desert"] [class*="text-slate-200"],
+html[data-theme="desert"] [class*="text-slate-300"],
+html[data-theme="desert"] [class*="text-slate-400"] {
+  color: #451a03 !important;
+}
+
+/* Theme: Dusk (Deep Night Dark Theme) */
+html[data-theme="dusk"], .theme-dusk {
+  color-scheme: dark;
+  --bg-gradient: linear-gradient(135deg, #020617 0%, #0f172a 50%, #1e1b4b 100%);
+  --card-bg: #0f172a;
+  --card-border: #818cf8;
+  --text-main: #f8fafc;
+}
+
+html[data-theme="dusk"] body {
+  background: linear-gradient(135deg, #020617 0%, #0f172a 50%, #1e1b4b 100%) !important;
+  color: #f8fafc !important;
+}
+
+/* Theme: High Contrast (Pure Black / Vivid Yellow) */
+html[data-theme="high-contrast"], .theme-high-contrast {
+  color-scheme: dark;
+  --bg-gradient: #000000;
+  --card-bg: #000000;
+  --card-border: #facc15;
+  --text-main: #facc15;
+}
+
+html[data-theme="high-contrast"] body {
+  background-color: #000000 !important;
+  color: #facc15 !important;
+}
+
+html[data-theme="high-contrast"] [class*="bg-slate-900"],
+html[data-theme="high-contrast"] [class*="bg-slate-950"],
+html[data-theme="high-contrast"] [class*="bg-slate-800"] {
+  background-color: #050505 !important;
+  border-color: #facc15 !important;
+  color: #facc15 !important;
+}
+
+html[data-theme="high-contrast"] [class*="text-slate-100"],
+html[data-theme="high-contrast"] [class*="text-slate-200"],
+html[data-theme="high-contrast"] [class*="text-slate-300"],
+html[data-theme="high-contrast"] [class*="text-amber-300"] {
+  color: #facc15 !important;
+}
+
