@@ -1,0 +1,6 @@
+{
+  "name": "ஊக்கமொழி (Ookkamozhi)",
+  "description": "Accessible AI-Powered Tamil Speech-Language Learning App for Children with Visual and Hearing Impairments",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
